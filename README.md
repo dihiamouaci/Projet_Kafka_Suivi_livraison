@@ -6,6 +6,7 @@ Projet Data Engineering complet pour le suivi des livraisons en temps réel, con
 
 Le système fournit une visibilité en temps réel sur l’état des livraisons, détecte les anomalies de trajet, génère des alertes contextualisées et conserve un historique exploitable pour le reporting.
 
+
 ## Architecture
 
 ```text
