@@ -1,0 +1,12 @@
+{
+  "annotations": {"list": []},
+  "editable": true,
+  "panels": [
+    {"type": "stat", "title": "Events Processed", "targets": [{"expr": "delivery_events_processed_total"}], "gridPos": {"x":0,"y":0,"w":8,"h":6}},
+    {"type": "stat", "title": "Alerts Created", "targets": [{"expr": "sum(delivery_alerts_created_total)"}], "gridPos": {"x":8,"y":0,"w":8,"h":6}},
+    {"type": "stat", "title": "Processing Errors", "targets": [{"expr": "delivery_processing_errors_total"}], "gridPos": {"x":16,"y":0,"w":8,"h":6}}
+  ],
+  "schemaVersion": 39,
+  "title": "Delivery Tracking Monitoring",
+  "version": 1
+}

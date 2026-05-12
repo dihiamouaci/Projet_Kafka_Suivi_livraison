@@ -1,0 +1,12 @@
+kafka-python==2.2.15
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+streamlit==1.41.1
+psycopg2-binary==2.9.9
+python-dotenv==1.0.1
+pydantic==2.10.4
+PyJWT==2.10.1
+passlib[bcrypt]==1.7.4
+prometheus-client==0.21.1
+requests==2.32.3
+pandas==2.2.3
